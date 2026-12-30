@@ -1,4 +1,3 @@
-
 import {
   Search,
   MapPin,
@@ -11,8 +10,7 @@ import {
   Building2,
   KeyRound,
   House,
-  UserRound,
-  ChevronDown
+  UserRound
 } from 'lucide-react'
 
 const properties = [
